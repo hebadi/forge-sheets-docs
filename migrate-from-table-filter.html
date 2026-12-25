@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Runs-on-Atlassian Confluence Formula Tables &amp; Audit Snapshots (Connect-to-Forge Migration) | ForgeSheets</title>
+    <meta
+      name="description"
+      content="Switch from legacy Atlassian Connect Confluence table macros to ForgeSheets: 100% Runs-on-Atlassian formula tables (=SUM, =AVG, =IF, =ROUND), 1-click starter templates, and immutable SHA-256 audit snapshots."
+    />
+    <link rel="canonical" href="https://hebadi.github.io/forge-sheets-docs/migrate-from-table-filter.html" />
+    <meta property="og:title" content="Runs-on-Atlassian Confluence Formula Tables | ForgeSheets" />
+    <meta property="og:description" content="Zero-egress Confluence Cloud formula tables and SHA-256 audit snapshots built 100% on Atlassian Forge. Free for 1–10 users; $0.95/user/mo for 11–100." />
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://hebadi.github.io/forge-sheets-docs/migrate-from-table-filter.html" />
+    <link rel="stylesheet" href="./styles.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Does ForgeSheets qualify for Runs on Atlassian?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. ForgeSheets is built 100% on Atlassian Forge with a single least-privilege scope (storage:app), zero external servers, zero outbound egress, and zero web triggers."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can we import existing Confluence tables or Excel CSVs into ForgeSheets?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Export any existing table or spreadsheet to CSV and paste it directly into the /ForgeSheets macro to preserve numeric values and formulas immediately."
+            }
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="./index.html" class="brand">ForgeSheets</a>
+        <nav class="nav-links">
+          <a href="./index.html">Overview</a>
+          <a href="./index.html#pricing">Pricing</a>
+          <a href="./migrate-from-table-filter.html">Connect-to-Forge Guide</a>
+          <a href="./privacy.html">Privacy</a>
+          <a href="./support.html">Support</a>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section class="hero">
+        <div class="container">
+          <div class="eyebrow">Connect-to-Forge Migration · Runs on Atlassian · Single storage:app Scope</div>
+          <h1>Zero-Egress Formula Tables for Confluence Cloud — No Nested Macro Headaches.</h1>
+          <p>
+            Finance, PMO, and compliance teams need live rollups (<code>=SUM</code>, <code>=AVG</code>, <code>=MIN</code>,
+            <code>=MAX</code>, <code>=ROUND</code>, <code>=IF</code>) and tamper-evident snapshots inside Confluence — without
+            shipping confidential budget data to external Connect servers or debugging nested SQL-macro syntax.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <h2>ForgeSheets vs. Legacy Connect Confluence Table Macros</h2>
+          <table>
+            <thead>
+              <tr>
+                <th>Criteria</th>
+                <th>ForgeSheets</th>
+                <th>Legacy Connect Table Add-ons</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Platform Architecture</strong></td>
+                <td>100% Atlassian Forge (<code>Runs on Atlassian</code> verified)</td>
+                <td>External Connect iframes &amp; vendor-hosted backends</td>
+              </tr>
+              <tr>
+                <td><strong>Required Scopes</strong></td>
+                <td><code>storage:app</code> only (zero external egress)</td>
+                <td>Broad page read/write + external network calls</td>
+              </tr>
+              <tr>
+                <td><strong>Formula Safety</strong></td>
+                <td>Deterministic parser (zero <code>eval()</code>, circular-ref &amp; <code>#DIV/0!</code> guards)</td>
+                <td>Complex nested SQL / macro syntax prone to page-edit breakage</td>
+              </tr>
+              <tr>
+                <td><strong>Audit Compliance</strong></td>
+                <td>Built-in SHA-256 immutable snapshots + side-by-side cell diffing</td>
+                <td>Manual Confluence page-history inspection</td>
+              </tr>
+              <tr>
+                <td><strong>11–100 User Pricing</strong></td>
+                <td><code>$0.95/user/mo</code> ($0/mo for 1–10 users)</td>
+                <td><code>$1.50–$2.50+/user/mo</code></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <h2>5-Minute Migration Checklist</h2>
+          <div class="grid">
+            <div class="card">
+              <h3>1. Export Existing Tables</h3>
+              <p>Export your budget, risk matrix, or OKR tables from Excel, Google Sheets, or legacy Confluence macros as CSV.</p>
+            </div>
+            <div class="card">
+              <h3>2. Insert /ForgeSheets</h3>
+              <p>Type <code>/ForgeSheets</code> on any Confluence Cloud page, paste your CSV (or pick a 1-click starter template), and verify live formulas.</p>
+            </div>
+            <div class="card">
+              <h3>3. Lock an Audit Snapshot</h3>
+              <p>Click <strong>Lock SHA-256 Snapshot</strong> before quarterly reviews so auditors can verify every cell change across versions.</p>
+            </div>
+          </div>
+          <p style="margin-top: 24px; font-size: 0.9rem; opacity: 0.8">
+            <strong>Trademark Notice:</strong> Atlassian, Confluence, and Forge are trademarks of Atlassian Pty Ltd. ForgeWorklog Labs is an independent Atlassian Marketplace vendor.
+          </p>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <span>ForgeSheets · ForgeWorklog Labs · 100% Pure Atlassian Forge (Runs on Atlassian)</span>
+        <span><a href="./index.html">Home</a> · <a href="./privacy.html">Privacy Policy</a> · <a href="./terms.html">Terms &amp; EULA</a> · <a href="./support.html">Support (&lt;24h SLA)</a></span>
+      </div>
+    </footer>
+  </body>
+</html>
