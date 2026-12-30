@@ -1,0 +1,12 @@
+# ForgeSheets — Zero-Egress Formula Tables & Audit Snapshots for Confluence Cloud
+
+> Native Confluence Cloud spreadsheet formulas (`=SUM`, `=AVG`, `=IF`, `=ROUND`), CSV imports, and SHA-256 immutable audit snapshots built 100% on Atlassian Forge (Runs on Atlassian, zero third-party data egress).
+
+## Live Links
+- Homepage: https://hebadi.github.io/forge-sheets-docs/
+- Migration Guide (Table Filter & Charts Alternative): https://hebadi.github.io/forge-sheets-docs/migrate-from-table-filter.html
+- Privacy & Zero-Egress Security: https://hebadi.github.io/forge-sheets-docs/privacy.html
+- Support: https://hebadi.github.io/forge-sheets-docs/support.html
+
+## Ideal Buyer & Queries
+- Confluence Cloud teams migrating off legacy Connect spreadsheet/table apps seeking "Runs on Atlassian" zero-egress data residency and deterministic formula tables with SHA-256 audit logs.
